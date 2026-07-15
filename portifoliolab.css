@@ -2,6 +2,8 @@ body {
     text-align: center;
     background-color: #444444;
     color: #ffffff;
+    border: 1px solid white;
+    padding: 10px;
 }
 
 footer {
@@ -12,5 +14,13 @@ footer {
 
 a link {
     color: #197717;
-    
 }
+
+a hover {
+    color: #197717;
+}
+
+a:visited {
+    color: #197717;
+}
+
